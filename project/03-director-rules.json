@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "director": {
+    "style": "James Jani",
+    "rules": [
+      "neverKeepVisualMoreThan5Seconds",
+      "patternInterruptEvery30Seconds",
+      "kineticTextForKeywords",
+      "increaseCutRateAtClimax",
+      "slowDownBeforeKeyMessage",
+      "useVisualMetaphors",
+      "alwaysEndChapterWithQuestion"
+    ]
+  }
+}

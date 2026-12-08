@@ -1,0 +1,20 @@
+{
+  "subtitle": {
+    "enabled": true,
+    "style": "kinetic"
+  },
+  "sync": {
+    "highlightWords": true,
+    "cameraPunchWords": [
+      "انتباه",
+      "دوبامين",
+      "تركيز",
+      "إدمان"
+    ],
+    "bassHitWords": [
+      "سرق",
+      "خطر",
+      "مليارات"
+    ]
+  }
+}

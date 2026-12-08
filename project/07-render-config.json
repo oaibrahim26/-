@@ -1,0 +1,11 @@
+{
+  "render": {
+    "fps": 30,
+    "width": 3840,
+    "height": 2160,
+    "codec": "h264",
+    "bitrate": "50M",
+    "audioCodec": "aac",
+    "export": "mp4"
+  }
+}

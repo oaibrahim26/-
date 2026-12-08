@@ -1,0 +1,22 @@
+{
+  "chapters": [
+    {
+      "id": "hook",
+      "title": "سرقة الانتباه",
+      "start": 0,
+      "end": 120,
+      "scenes": [
+        {
+          "id": "scene01",
+          "start": 0,
+          "duration": 8,
+          "narration": "منذ اللحظة التي استيقظت فيها هذا الصباح.",
+          "visualType": "ai_video",
+          "camera": "slow_push",
+          "emotion": "curiosity",
+          "music": "dark_ambient"
+        }
+      ]
+    }
+  ]
+}

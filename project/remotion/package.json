@@ -1,0 +1,22 @@
+{
+  "name": "hadid-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion project for Hadid documentary — كيف سُرقت قدرتك على التركيز",
+  "scripts": {
+    "start": "remotion studio",
+    "render": "remotion render HadidVideo out/hadid.mp4",
+    "still": "remotion still HadidVideo out/still.png --frame=0",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "remotion": "^4.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}

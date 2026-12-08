@@ -1,0 +1,18 @@
+{
+  "images": {
+    "provider": "GPTImage"
+  },
+  "video": {
+    "provider": "Runway"
+  },
+  "voice": {
+    "provider": "EdgeTTS",
+    "voice": "ar-SA-HamedNeural"
+  },
+  "stock": {
+    "provider": "Pexels"
+  },
+  "music": {
+    "provider": "EpidemicSound"
+  }
+}

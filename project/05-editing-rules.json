@@ -1,0 +1,12 @@
+{
+  "editing": {
+    "maxStaticScene": 4,
+    "chapterMusicSwitch": true,
+    "motionBlur": true,
+    "autoSpeedRamp": true,
+    "autoPunchIn": true,
+    "subtitleStyle": "kinetic",
+    "useImpactForBigIdeas": true,
+    "useWhooshForTransitions": true
+  }
+}
