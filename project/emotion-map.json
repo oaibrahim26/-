@@ -1,0 +1,78 @@
+{
+  "version": "1.0.0",
+  "theme": "Dark Documentary (from 01-project.json)",
+  "mapping": {
+    "curiosity": {
+      "palette": { "from": "#0a1628", "to": "#123a5c", "accent": "#4fc3f7" },
+      "camera": "slow_push",
+      "musicMood": "mysterious_cinematic",
+      "sfx": "ambient_wind_low",
+      "visualStrategy": "wide_shot_with_light_rays",
+      "emotionTag": "curiosity_awakened"
+    },
+    "tension": {
+      "palette": { "from": "#1a0505", "to": "#4a0e0e", "accent": "#ff5252" },
+      "camera": "zoom_in",
+      "musicMood": "suspense_dark",
+      "sfx": "heartbeat_low",
+      "visualStrategy": "close_up_shadows",
+      "emotionTag": "tension_building"
+    },
+    "fear": {
+      "palette": { "from": "#0d0d1a", "to": "#2a1a3a", "accent": "#b388ff" },
+      "camera": "dolly",
+      "musicMood": "horror_minimal",
+      "sfx": "whisper_static",
+      "visualStrategy": "distorted_perspective",
+      "emotionTag": "fear_induced"
+    },
+    "hope": {
+      "palette": { "from": "#1a1205", "to": "#4a320e", "accent": "#ffb74d" },
+      "camera": "pan_right",
+      "musicMood": "uplifting_orchestral",
+      "sfx": "light_chime",
+      "visualStrategy": "golden_hour_light",
+      "emotionTag": "hope_restored"
+    },
+    "sadness": {
+      "palette": { "from": "#0a0a14", "to": "#1e2a4a", "accent": "#90caf9" },
+      "camera": "static",
+      "musicMood": "melancholic_piano",
+      "sfx": "rain_distant",
+      "visualStrategy": "slow_motion_blur",
+      "emotionTag": "sadness_felt"
+    },
+    "anger": {
+      "palette": { "from": "#140505", "to": "#3a0a0a", "accent": "#ff7043" },
+      "camera": "zoom_out",
+      "musicMood": "aggressive_drums",
+      "sfx": "explosion_distant",
+      "visualStrategy": "sharp_angles_red",
+      "emotionTag": "anger_released"
+    },
+    "shock": {
+      "palette": { "from": "#050a14", "to": "#0e2a4a", "accent": "#4dd0e1" },
+      "camera": "pan_left",
+      "musicMood": "sudden_silence",
+      "sfx": "glass_break",
+      "visualStrategy": "high_contrast_flash",
+      "emotionTag": "shock_experienced"
+    },
+    "calm": {
+      "palette": { "from": "#0a1410", "to": "#14342a", "accent": "#81c784" },
+      "camera": "static",
+      "musicMood": "ambient_nature",
+      "sfx": "water_flow",
+      "visualStrategy": "soft_focus_green",
+      "emotionTag": "calm_achieved"
+    }
+  },
+  "default": {
+    "palette": { "from": "#0a0a0a", "to": "#1c1c1c", "accent": "#ffffff" },
+    "camera": "static",
+    "musicMood": "neutral_ambient",
+    "sfx": "none",
+    "visualStrategy": "minimalist_dark",
+    "emotionTag": "neutral"
+  }
+}

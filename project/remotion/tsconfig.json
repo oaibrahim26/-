@@ -9,7 +9,9 @@
     "resolveJsonModule": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "types": ["react"]
+    "types": ["react"],
+    "allowSyntheticDefaultImports": true
   },
-  "include": ["src", "remotion.config.ts"]
+  "include": ["src", "remotion.config.ts"],
+  "exclude": ["node_modules"]
 }

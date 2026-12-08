@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "directorName": "AI Cinematic Director (Hadid)",
+  "purpose": "Optimize every scene for YouTube audience retention using emotion tagging and visual strategy",
+  "strategy": {
+    "visualStrategy": "Every scene receives a cinematic visual strategy mapping emotion to camera, lighting, and composition",
+    "emotionTagging": "Every scene receives emotion tagging based on 02-storyboard.json narration and 01-project.json theme",
+    "promptGeneration": {
+      "image": "Generate high-quality image prompts for keyframes (GPTImage / Runway)",
+      "video": "Generate video prompts for motion sequences (Runway / Pika)",
+      "bRoll": "Generate B-Roll prompts for transitions and atmosphere (Pexels / stock)"
+    },
+    "soundtrack": {
+      "musicMood": "Generate music mood recommendations (EpidemicSound / custom)",
+      "sfx": "Generate SFX recommendations (ambient, punch, bass-hit, transition)"
+    },
+    "retentionOptimization": {
+      "patternInterrupt": "Every 30s (director rule) — visual shift + audio punch",
+      "keyMessageSlowDown": "Before punch words (director rule) — 1.8 wps vs 2.6 wps",
+      "chapterEndQuestion": "Always end chapter with question (director rule) — retention hook",
+      "climaxCutRate": "3s chunks for high-intensity emotions (director rule)"
+    }
+  },
+  "assetMapping": {
+    "imageProvider": "GPTImage",
+    "videoProvider": "Runway",
+    "bRollProvider": "Pexels",
+    "musicProvider": "EpidemicSound",
+    "sfxProvider": "Custom / EdgeTTS"
+  }
+}

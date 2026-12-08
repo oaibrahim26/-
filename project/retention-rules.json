@@ -1,0 +1,53 @@
+{
+  "version": "1.0.0",
+  "retentionGoal": "Maximize YouTube audience retention for 900s documentary",
+  "rules": [
+    {
+      "id": "pattern_interrupt",
+      "trigger": "Every 30 seconds (director rule)",
+      "action": "Visual shift + audio punch + camera punch-in",
+      "effect": "Prevents drop-off at 30s mark",
+      "priority": "high"
+    },
+    {
+      "id": "key_message_slow_down",
+      "trigger": "Before cameraPunchWords / bassHitWords (06-voice-sync.json)",
+      "action": "Reduce words per second from 2.6 to 1.8 (director rule)",
+      "effect": "Increases comprehension and retention of key messages",
+      "priority": "high"
+    },
+    {
+      "id": "chapter_end_question",
+      "trigger": "Last chunk of each chapter (director rule)",
+      "action": "Display question card + pause + transition",
+      "effect": "Creates curiosity gap — viewer stays for next chapter",
+      "priority": "critical"
+    },
+    {
+      "id": "climax_cut_rate",
+      "trigger": "High-intensity emotions (tension, fear, anger, shock, climax)",
+      "action": "Reduce chunk duration from 5s to 3s (director rule)",
+      "effect": "Increases adrenaline and prevents boredom",
+      "priority": "high"
+    },
+    {
+      "id": "emotion_tagging",
+      "trigger": "Every scene (02-storyboard.json emotion field)",
+      "action": "Map emotion to palette, camera, music mood, SFX",
+      "effect": "Creates emotional resonance — viewer stays engaged",
+      "priority": "medium"
+    },
+    {
+      "id": "visual_strategy",
+      "trigger": "Every scene (02-storyboard.json visualType field)",
+      "action": "Generate image/video/B-Roll prompts matching strategy",
+      "effect": "Visual variety prevents monotony",
+      "priority": "medium"
+    }
+  ],
+  "metrics": {
+    "targetRetention": "70% at 300s, 50% at 600s, 30% at 900s",
+    "dropOffThreshold": "5% per 30s chunk without pattern interrupt",
+    "engagementBoost": "+15% from emotion tagging, +10% from visual strategy"
+  }
+}
