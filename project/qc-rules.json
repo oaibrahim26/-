@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "projectId": "focus_stolen",
+  "qcRules": [
+    {
+      "ruleId": "qc-001",
+      "category": "visual",
+      "description": "Check image prompt matches visualType and emotionTag",
+      "criteria": "imagePrompt contains visualStrategy and emotionTag from emotion-map.json",
+      "severity": "high",
+      "automated": true
+    },
+    {
+      "ruleId": "qc-002",
+      "category": "video",
+      "description": "Check video prompt matches duration and cameraMovement",
+      "criteria": "videoPrompt duration matches shot duration; cameraMovement matches shot cameraMovement",
+      "severity": "high",
+      "automated": true
+    },
+    {
+      "ruleId": "qc-003",
+      "category": "audio",
+      "description": "Check music mood and SFX match emotionTag",
+      "criteria": "musicMood and sfxRecommendation from emotion-map.json",
+      "severity": "medium",
+      "automated": true
+    },
+    {
+      "ruleId": "qc-004",
+      "category": "retention",
+      "description": "Check retention rules applied correctly",
+      "criteria": "patternInterrupt, keyMessage, chapterEnd flags match retention-rules.json",
+      "severity": "high",
+      "automated": true
+    },
+    {
+      "ruleId": "qc-005",
+      "category": "subtitle",
+      "description": "Check subtitle style matches editing rules",
+      "criteria": "subtitleStyle from 05-editing-rules.json (kinetic)",
+      "severity": "medium",
+      "automated": true
+    },
+    {
+      "ruleId": "qc-006",
+      "category": "timing",
+      "description": "Check timestamps match duration and fps",
+      "criteria": "startSeconds + durationSeconds = endSeconds; durationFrames = durationSeconds * fps",
+      "severity": "critical",
+      "automated": true
+    },
+    {
+      "ruleId": "qc-007",
+      "category": "importance",
+      "description": "Check importanceScore aligns with retention rules",
+      "criteria": "patternInterrupt or keyMessage or chapterEnd = high importance (0.9+)",
+      "severity": "medium",
+      "automated": true
+    }
+  ],
+  "metadata": {
+    "totalRules": 7,
+    "generatedAt": "2026-12-08T05:35:00Z",
+    "complianceTarget": "100%"
+  }
+}

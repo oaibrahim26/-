@@ -1,0 +1,118 @@
+{
+  "version": "1.0.0",
+  "projectId": "focus_stolen",
+  "title": "كيف سُرقت قدرتك على التركيز",
+  "generatedAt": "2026-12-08T05:35:00Z",
+  "inventory": {
+    "images": [
+      {
+        "assetId": "img-001",
+        "shotId": "shot-001",
+        "provider": "GPTImage",
+        "prompt": "Dark Documentary style, wide_shot_with_light_rays, slow_push perspective, منذ اللحظة التي استيقظت فيها هذا الصباح..., emotion: curiosity_awakened, palette: #0a1628 to #123a5c, accent: #4fc3f7, 4K, cinematic lighting, James Jani aesthetic --ar 16:9",
+        "status": "planned",
+        "estimatedCost": "0.05",
+        "priority": "high"
+      },
+      {
+        "assetId": "img-002",
+        "shotId": "shot-002",
+        "provider": "GPTImage",
+        "prompt": "Dark Documentary style, wide_shot_with_light_rays, slow_push perspective, منذ اللحظة التي استيقظت فيها هذا الصباح..., emotion: curiosity_awakened, palette: #0a1628 to #123a5c, accent: #4fc3f7, 4K, cinematic lighting, James Jani aesthetic --ar 16:9",
+        "status": "planned",
+        "estimatedCost": "0.05",
+        "priority": "high"
+      }
+    ],
+    "videos": [
+      {
+        "assetId": "vid-001",
+        "shotId": "shot-001",
+        "provider": "Runway",
+        "prompt": "Cinematic motion: slow_push, wide_shot_with_light_rays, منذ اللحظة التي استيقظت فيها هذا الصباح..., emotion: curiosity_awakened, duration: 5.0s, , 4K, 30fps, Dark Documentary",
+        "status": "planned",
+        "estimatedCost": "1.20",
+        "priority": "high"
+      },
+      {
+        "assetId": "vid-002",
+        "shotId": "shot-002",
+        "provider": "Runway",
+        "prompt": "Cinematic motion: slow_push, wide_shot_with_light_rays, منذ اللحظة التي استيقظت فيها هذا الصباح..., emotion: curiosity_awakened, duration: 3.0s, , 4K, 30fps, Dark Documentary",
+        "status": "planned",
+        "estimatedCost": "0.72",
+        "priority": "high"
+      }
+    ],
+    "bRoll": [
+      {
+        "assetId": "broll-001",
+        "shotId": "shot-001",
+        "provider": "Pexels",
+        "prompt": "B-Roll for curiosity scene: wide_shot_with_light_rays, منذ اللحظة التي استيقظت فيها هذا الصباح..., atmosphere: mysterious_cinematic, 4K, slow motion",
+        "status": "planned",
+        "estimatedCost": "0.00",
+        "priority": "medium"
+      },
+      {
+        "assetId": "broll-002",
+        "shotId": "shot-002",
+        "provider": "Pexels",
+        "prompt": "B-Roll for curiosity scene: wide_shot_with_light_rays, منذ اللحظة التي استيقظت فيها هذا الصباح..., atmosphere: mysterious_cinematic, 4K, slow motion",
+        "status": "planned",
+        "estimatedCost": "0.00",
+        "priority": "medium"
+      }
+    ],
+    "music": [
+      {
+        "assetId": "music-001",
+        "shotId": "shot-001",
+        "provider": "EpidemicSound",
+        "mood": "mysterious_cinematic",
+        "trackSuggestion": "mysterious_cinematic_hadid_documentary_curiosity",
+        "status": "planned",
+        "estimatedCost": "0.10",
+        "priority": "high"
+      },
+      {
+        "assetId": "music-002",
+        "shotId": "shot-002",
+        "provider": "EpidemicSound",
+        "mood": "mysterious_cinematic",
+        "trackSuggestion": "mysterious_cinematic_hadid_documentary_curiosity",
+        "status": "planned",
+        "estimatedCost": "0.10",
+        "priority": "high"
+      }
+    ],
+    "sfx": [
+      {
+        "assetId": "sfx-001",
+        "shotId": "shot-001",
+        "provider": "Custom",
+        "recommendation": "ambient_wind_low",
+        "status": "planned",
+        "estimatedCost": "0.00",
+        "priority": "medium"
+      },
+      {
+        "assetId": "sfx-002",
+        "shotId": "shot-002",
+        "provider": "Custom",
+        "recommendation": "ambient_wind_low",
+        "status": "planned",
+        "estimatedCost": "0.00",
+        "priority": "medium"
+      }
+    ]
+  },
+  "summary": {
+    "totalImages": 2,
+    "totalVideos": 2,
+    "totalBRoll": 2,
+    "totalMusic": 2,
+    "totalSFX": 2,
+    "estimatedTotalCost": "2.22"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "version": "1.0.0",
+  "projectId": "focus_stolen",
+  "language": "ar",
+  "narrationMap": [
+    {
+      "shotId": "shot-001",
+      "sceneId": "scene01",
+      "chapterId": "hook",
+      "startSeconds": 0.0,
+      "endSeconds": 5.0,
+      "duration": 5.0,
+      "narration": "منذ اللحظة التي استيقظت فيها هذا الصباح.",
+      "words": [
+        {
+          "word": "منذ",
+          "cleanWord": "منذ",
+          "index": 0,
+          "startSeconds": 0.0,
+          "endSeconds": 0.4,
+          "isPunch": false,
+          "isBass": false
+        },
+        {
+          "word": "اللحظة",
+          "cleanWord": "اللحظة",
+          "index": 1,
+          "startSeconds": 0.4,
+          "endSeconds": 0.8,
+          "isPunch": false,
+          "isBass": false
+        },
+        {
+          "word": "التي",
+          "cleanWord": "التي",
+          "index": 2,
+          "startSeconds": 0.8,
+          "endSeconds": 1.2,
+          "isPunch": false,
+          "isBass": false
+        },
+        {
+          "word": "استيقظت",
+          "cleanWord": "استيقظت",
+          "index": 3,
+          "startSeconds": 1.2,
+          "endSeconds": 1.6,
+          "isPunch": false,
+          "isBass": false
+        },
+        {
+          "word": "فيها",
+          "cleanWord": "فيها",
+          "index": 4,
+          "startSeconds": 1.6,
+          "endSeconds": 2.0,
+          "isPunch": false,
+          "isBass": false
+        },
+        {
+          "word": "هذا",
+          "cleanWord": "هذا",
+          "index": 5,
+          "startSeconds": 2.0,
+          "endSeconds": 2.4,
+          "isPunch": false,
+          "isBass": false
+        },
+        {
+          "word": "الصباح",
+          "cleanWord": "الصباح",
+          "index": 6,
+          "startSeconds": 2.4,
+          "endSeconds": 2.8,
+          "isPunch": false,
+          "isBass": false
+        },
+        {
+          "word": ".",
+          "cleanWord": "",
+          "index": 7,
+          "startSeconds": 2.8,
+          "endSeconds": 5.0,
+          "isPunch": false,
+          "isBass": false
+        }
+      ],
+      "punchWords": [],
+      "bassHitWords": [],
+      "retentionNote": "Standard flow"
+    },
+    {
+      "shotId": "shot-002",
+      "sceneId": "scene01",
+      "chapterId": "hook",
+      "startSeconds": 5.0,
+      "endSeconds": 8.0,
+      "duration": 3.0,
+      "narration": "منذ اللحظة التي استيقظت فيها هذا الصباح.",
+      "words": [],
+      "punchWords": [],
+      "bassHitWords": [],
+      "retentionNote": "Standard flow"
+    }
+  ],
+  "metadata": {
+    "totalShots": 2,
+    "totalWords": 8,
+    "generatedAt": "2026-12-08T05:35:00Z"
+  }
+}

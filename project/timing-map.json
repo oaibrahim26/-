@@ -1,0 +1,50 @@
+{
+  "version": "1.0.0",
+  "projectId": "focus_stolen",
+  "fps": 30,
+  "totalDuration": 900,
+  "timingMap": [
+    {
+      "shotId": "shot-001",
+      "sceneId": "scene01",
+      "chapterId": "hook",
+      "startFrame": 0,
+      "endFrame": 150,
+      "startSeconds": 0.0,
+      "endSeconds": 5.0,
+      "durationSeconds": 5.0,
+      "durationFrames": 150,
+      "chunkIndex": 0,
+      "isPatternInterrupt": false,
+      "isKeyMessage": false,
+      "isChapterStart": true,
+      "isChapterEnd": false,
+      "retentionNote": "Standard flow",
+      "timestamp": "00:00:00.000 - 00:00:05.000"
+    },
+    {
+      "shotId": "shot-002",
+      "sceneId": "scene01",
+      "chapterId": "hook",
+      "startFrame": 150,
+      "endFrame": 240,
+      "startSeconds": 5.0,
+      "endSeconds": 8.0,
+      "durationSeconds": 3.0,
+      "durationFrames": 90,
+      "chunkIndex": 1,
+      "isPatternInterrupt": false,
+      "isKeyMessage": false,
+      "isChapterStart": false,
+      "isChapterEnd": true,
+      "retentionNote": "Standard flow",
+      "timestamp": "00:00:05.000 - 00:00:08.000"
+    }
+  ],
+  "metadata": {
+    "totalShots": 2,
+    "totalDurationSeconds": 8.0,
+    "totalDurationFrames": 240,
+    "generatedAt": "2026-12-08T05:35:00Z"
+  }
+}
