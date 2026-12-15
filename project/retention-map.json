@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "projectId": "focus_stolen",
+  "retentionGoal": "Maximize YouTube audience retention for 900s documentary",
+  "shotRetentionMap": [
+    {
+      "shotId": "shot-001",
+      "sceneId": "scene01",
+      "chapterId": "hook",
+      "startSeconds": 0.0,
+      "endSeconds": 5.0,
+      "duration": 5.0,
+      "retentionRule": "Standard flow",
+      "priority": "high",
+      "estimatedRetentionBoost": "+0%",
+      "dropOffRisk": "low",
+      "action": "none",
+      "note": "Chapter start — curiosity awakening (standard flow)"
+    },
+    {
+      "shotId": "shot-002",
+      "sceneId": "scene01",
+      "chapterId": "hook",
+      "startSeconds": 5.0,
+      "endSeconds": 8.0,
+      "duration": 3.0,
+      "retentionRule": "Standard flow",
+      "priority": "high",
+      "estimatedRetentionBoost": "+0%",
+      "dropOffRisk": "low",
+      "action": "none",
+      "note": "Chapter end — question card (standard flow, but chapter end triggers question in ChapterCard)"
+    }
+  ],
+  "summary": {
+    "totalShots": 2,
+    "targetRetention": "70% at 300s, 50% at 600s, 30% at 900s",
+    "estimatedOverallBoost": "+0% (baseline for hook chapter)",
+    "generatedAt": "2026-12-08T05:35:00Z"
+  }
+}
