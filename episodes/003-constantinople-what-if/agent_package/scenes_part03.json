@@ -10,7 +10,7 @@
   },
   "photos": {
     "gen_s2_cannon": {
-      "src": "assets/gen_s2_cannon.jpg"
+      "src": "assets/illustrative_bronze_cannon.jpg"
     },
     "commons_armoury": {
       "src": "assets/commons_armoury.jpg"
@@ -43,7 +43,7 @@
       "src": "assets/horn.jpg"
     },
     "gen_s2_ships_land": {
-      "src": "assets/gen_s2_ships_land.jpg"
+      "src": "assets/illustrative_ships_land.jpg"
     },
     "commons_genoa": {
       "src": "assets/commons_genoa.jpg"
@@ -67,10 +67,10 @@
       "cards": [
         [
           "gen_s2_cannon",
-          190,
-          -90,
-          500,
-          330,
+          185,
+          -30,
+          650,
+          355,
           -3,
           1.0
         ],
@@ -102,6 +102,14 @@
           "color": "#d8be96",
           "at": 2.98,
           "backing": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "مدفع توضيحي",
+          "x": 495,
+          "y": 265,
+          "at": 0.1
         }
       ]
     },
@@ -292,10 +300,10 @@
       "cards": [
         [
           "gen_s2_ships_land",
-          190,
-          -90,
-          500,
-          330,
+          185,
+          -30,
+          650,
+          355,
           -3,
           1.1
         ],
@@ -317,6 +325,14 @@
           2,
           1.4
         ]
+      ],
+      "tags": [
+        {
+          "text": "تصوّر توضيحي",
+          "x": 495,
+          "y": 265,
+          "at": 28.1
+        }
       ]
     },
     {
@@ -326,10 +342,10 @@
       "cards": [
         [
           "gen_s2_ships_land",
-          190,
-          -90,
-          500,
-          330,
+          185,
+          -30,
+          650,
+          355,
           -3,
           1.1
         ],
@@ -368,6 +384,14 @@
           "y": 680,
           "at": 32.26,
           "size": 55
+        }
+      ],
+      "tags": [
+        {
+          "text": "تصوّر توضيحي",
+          "x": 495,
+          "y": 265,
+          "at": 32.36
         }
       ]
     },
@@ -502,7 +526,8 @@
           "size": 125,
           "color": "#d8be96",
           "at": 45.54,
-          "backing": true
+          "backing": true,
+          "atomic": true
         }
       ]
     },
@@ -541,7 +566,7 @@
       ],
       "words": [
         {
-          "text": "سقط قائد الدفاع",
+          "text": "أُصيب قائد الدفاع",
           "x": 960,
           "y": 540,
           "size": 125,
