@@ -1,0 +1,587 @@
+{
+ "fps": 24,
+ "duration": 60.8,
+ "logo": {
+  "src": "assets/rawaq_logo.png",
+  "x": 40,
+  "y": 32,
+  "width": 128,
+  "opacity": 0.95
+ },
+ "photos": {
+  "gen_s1_city": {
+   "src": "assets/gen_s1_city.jpg"
+  },
+  "walls": {
+   "src": "assets/walls.jpg"
+  },
+  "hagia": {
+   "src": "assets/hagia.jpg"
+  },
+  "horn": {
+   "src": "assets/horn.jpg"
+  },
+  "commons_golden_gate": {
+   "src": "assets/commons_golden_gate.jpg"
+  },
+  "parchment": {
+   "src": "assets/parchment.jpg"
+  },
+  "ruins": {
+   "src": "assets/ruins.jpg"
+  },
+  "gen_s1_defenders": {
+   "src": "assets/gen_s1_defenders.jpg"
+  },
+  "camp": {
+   "src": "assets/camp.jpg"
+  },
+  "commons_genoa": {
+   "src": "assets/commons_genoa.jpg"
+  },
+  "commons_armoury": {
+   "src": "assets/commons_armoury.jpg"
+  },
+  "gen_s2_fall": {
+   "src": "assets/gen_s2_fall.jpg"
+  },
+  "gen_s2_cannon": {
+   "src": "assets/gen_s2_cannon.jpg"
+  }
+ },
+ "videos": {},
+ "scenes": [
+  {
+   "id": "p02s01",
+   "start": 0.0,
+   "end": 4.5,
+   "cards": [
+    [
+     "gen_s1_city",
+     -90,
+     20,
+     900,
+     620,
+     -4,
+     1.0
+    ],
+    [
+     "walls",
+     1180,
+     -90,
+     760,
+     520,
+     4,
+     0.8
+    ],
+    [
+     "hagia",
+     -60,
+     650,
+     640,
+     430,
+     3,
+     1.4
+    ]
+   ],
+   "words": [
+    {
+     "text": "لم تعد عاصمة",
+     "x": 1150,
+     "y": 560,
+     "size": 175,
+     "color": "#d8be96",
+     "at": 0.7,
+     "backing": true
+    }
+   ]
+  },
+  {
+   "id": "p02s02",
+   "start": 4.5,
+   "end": 12.5,
+   "cards": [
+    [
+     "horn",
+     -120,
+     -70,
+     820,
+     560,
+     -5,
+     1.1
+    ],
+    [
+     "commons_golden_gate",
+     1220,
+     600,
+     720,
+     480,
+     4,
+     1.3
+    ],
+    [
+     "parchment",
+     -70,
+     640,
+     620,
+     420,
+     3,
+     1.4
+    ]
+   ],
+   "words": [
+    {
+     "text": "تقلّصت الأراضي",
+     "x": 800,
+     "y": 560,
+     "size": 175,
+     "color": "#ffffff",
+     "at": 5.2,
+     "backing": true
+    }
+   ]
+  },
+  {
+   "id": "p02s03",
+   "start": 12.5,
+   "end": 18.9,
+   "cards": [
+    [
+     "walls",
+     -100,
+     -60,
+     880,
+     600,
+     -3,
+     1.0
+    ],
+    [
+     "commons_golden_gate",
+     1200,
+     620,
+     700,
+     460,
+     4,
+     1.2
+    ],
+    [
+     "ruins",
+     -80,
+     660,
+     600,
+     420,
+     3,
+     1.4
+    ]
+   ],
+   "counter": {
+    "suffix": "",
+    "to": 1000,
+    "doneAt": 18.3,
+    "x": 960,
+    "y": 470,
+    "size": 260
+   },
+   "strips": [
+    {
+     "text": "عام من الصمود",
+     "x": 960,
+     "y": 700,
+     "at": 13.3,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "id": "p02s04",
+   "start": 18.9,
+   "end": 25.9,
+   "cards": [
+    [
+     "gen_s1_defenders",
+     -140,
+     -90,
+     720,
+     500,
+     -6,
+     1.2
+    ],
+    [
+     "camp",
+     1300,
+     -100,
+     700,
+     480,
+     5,
+     0.8
+    ],
+    [
+     "walls",
+     -80,
+     660,
+     620,
+     420,
+     3,
+     1.4
+    ]
+   ],
+   "counter": {
+    "suffix": "",
+    "to": 7000,
+    "doneAt": 25.3,
+    "x": 960,
+    "y": 470,
+    "size": 260
+   },
+   "strips": [
+    {
+     "text": "مقاتل فقط",
+     "x": 960,
+     "y": 700,
+     "at": 19.7,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "id": "p02s05",
+   "start": 25.9,
+   "end": 31.2,
+   "cards": [
+    [
+     "commons_genoa",
+     -90,
+     20,
+     900,
+     620,
+     -4,
+     1.0
+    ],
+    [
+     "horn",
+     1180,
+     -90,
+     760,
+     520,
+     4,
+     0.8
+    ],
+    [
+     "gen_s1_defenders",
+     -60,
+     650,
+     640,
+     430,
+     3,
+     1.4
+    ]
+   ],
+   "words": [
+    {
+     "text": "700 من جنوة",
+     "x": 1150,
+     "y": 560,
+     "size": 175,
+     "color": "#d8be96",
+     "at": 26.6,
+     "backing": true
+    }
+   ]
+  },
+  {
+   "id": "p02s06",
+   "start": 31.2,
+   "end": 41.8,
+   "cards": [
+    [
+     "camp",
+     -120,
+     -70,
+     820,
+     560,
+     -5,
+     1.1
+    ],
+    [
+     "commons_armoury",
+     1220,
+     600,
+     720,
+     480,
+     4,
+     1.3
+    ],
+    [
+     "ruins",
+     -70,
+     640,
+     620,
+     420,
+     3,
+     1.4
+    ]
+   ],
+   "counter": {
+    "suffix": "",
+    "to": 100000,
+    "doneAt": 41.2,
+    "x": 960,
+    "y": 470,
+    "size": 260
+   },
+   "strips": [
+    {
+     "text": "تقدير أعلى — المؤرخون يتباينون",
+     "x": 960,
+     "y": 700,
+     "at": 32.0,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "id": "p02s07",
+   "start": 41.8,
+   "end": 46.2,
+   "cards": [
+    [
+     "gen_s1_defenders",
+     -100,
+     -60,
+     880,
+     600,
+     -3,
+     1.0
+    ],
+    [
+     "camp",
+     1200,
+     620,
+     700,
+     460,
+     4,
+     1.2
+    ],
+    [
+     "parchment",
+     -80,
+     660,
+     600,
+     420,
+     3,
+     1.4
+    ]
+   ],
+   "words": [
+    {
+     "text": "1 ضد 10",
+     "x": 1150,
+     "y": 560,
+     "size": 175,
+     "color": "#d8be96",
+     "at": 42.5,
+     "backing": true
+    }
+   ]
+  },
+  {
+   "id": "p02s08",
+   "start": 46.2,
+   "end": 50.1,
+   "cards": [
+    [
+     "hagia",
+     -140,
+     -90,
+     720,
+     500,
+     -6,
+     1.2
+    ],
+    [
+     "gen_s1_city",
+     1300,
+     -100,
+     700,
+     480,
+     5,
+     0.8
+    ],
+    [
+     "walls",
+     -80,
+     660,
+     620,
+     420,
+     3,
+     1.4
+    ]
+   ],
+   "words": [
+    {
+     "text": "قسطنطين الحادي عشر",
+     "x": 800,
+     "y": 560,
+     "size": 150,
+     "color": "#ffffff",
+     "at": 46.9,
+     "backing": true
+    }
+   ]
+  },
+  {
+   "id": "p02s09",
+   "start": 50.1,
+   "end": 53.7,
+   "cards": [
+    [
+     "horn",
+     -90,
+     20,
+     900,
+     620,
+     -4,
+     1.0
+    ],
+    [
+     "ruins",
+     1180,
+     -90,
+     760,
+     520,
+     4,
+     0.8
+    ],
+    [
+     "parchment",
+     -60,
+     650,
+     640,
+     430,
+     3,
+     1.4
+    ]
+   ],
+   "words": [
+    {
+     "text": "الهرب؟",
+     "x": 1150,
+     "y": 560,
+     "size": 175,
+     "color": "#d8be96",
+     "at": 50.8,
+     "backing": true,
+     "strikeAt": 52.9
+    }
+   ]
+  },
+  {
+   "id": "p02s10",
+   "start": 53.7,
+   "end": 58.1,
+   "cards": [
+    [
+     "gen_s2_fall",
+     -120,
+     -70,
+     820,
+     560,
+     -5,
+     1.1
+    ],
+    [
+     "walls",
+     1220,
+     600,
+     720,
+     480,
+     4,
+     1.3
+    ],
+    [
+     "hagia",
+     -70,
+     640,
+     620,
+     420,
+     3,
+     1.4
+    ]
+   ],
+   "words": [
+    {
+     "text": "احفظ الرفض",
+     "x": 800,
+     "y": 560,
+     "size": 175,
+     "color": "#ffffff",
+     "at": 54.4,
+     "backing": true
+    }
+   ]
+  },
+  {
+   "id": "p02s11",
+   "start": 58.1,
+   "end": 60.8,
+   "cards": [
+    [
+     "camp",
+     -100,
+     -60,
+     880,
+     600,
+     -3,
+     1.0
+    ],
+    [
+     "gen_s2_cannon",
+     1200,
+     620,
+     700,
+     460,
+     4,
+     1.2
+    ],
+    [
+     "ruins",
+     -80,
+     660,
+     600,
+     420,
+     3,
+     1.4
+    ]
+   ],
+   "words": [
+    {
+     "text": "6 أبريل",
+     "x": 1150,
+     "y": 560,
+     "size": 175,
+     "color": "#d8be96",
+     "at": 58.8,
+     "backing": true
+    }
+   ]
+  }
+ ],
+ "sweeps": [
+  {
+   "at": 18.9,
+   "photo": "gen_s1_defenders",
+   "dir": 1
+  },
+  {
+   "at": 41.8,
+   "photo": "gen_s1_defenders",
+   "dir": -1
+  },
+  {
+   "at": 53.7,
+   "photo": "gen_s2_fall",
+   "dir": 1
+  }
+ ],
+ "sourceText": []
+}
