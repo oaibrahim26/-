@@ -1,0 +1,522 @@
+{
+  "fps": 24,
+  "duration": 51.08,
+  "logo": {
+    "src": "assets/rawaq_logo.png",
+    "x": 40,
+    "y": 32,
+    "width": 128,
+    "opacity": 0.95
+  },
+  "photos": {
+    "gen_s6_istanbul": {
+      "src": "assets/gen_s6_istanbul.jpg"
+    },
+    "hagia": {
+      "src": "assets/hagia.jpg"
+    },
+    "horn": {
+      "src": "assets/horn.jpg"
+    },
+    "gen_s6_mix": {
+      "src": "assets/gen_s6_mix.jpg"
+    },
+    "walls": {
+      "src": "assets/walls.jpg"
+    },
+    "gen_s6_soul": {
+      "src": "assets/gen_s6_soul.jpg"
+    },
+    "gen_s6_miracle": {
+      "src": "assets/gen_s6_miracle.jpg"
+    },
+    "parchment": {
+      "src": "assets/parchment.jpg"
+    },
+    "ruins": {
+      "src": "assets/ruins.jpg"
+    },
+    "gen_s6_verdict": {
+      "src": "assets/gen_s6_verdict.jpg"
+    },
+    "gen_s3_protected": {
+      "src": "assets/gen_s3_protected.jpg"
+    },
+    "camp": {
+      "src": "assets/camp.jpg"
+    },
+    "gen_s6_fate": {
+      "src": "assets/gen_s6_fate.jpg"
+    },
+    "gen_s4_direction": {
+      "src": "assets/gen_s4_direction.jpg"
+    }
+  },
+  "videos": {},
+  "scenes": [
+    {
+      "id": "p07s01",
+      "start": 0.0,
+      "end": 4.3,
+      "cards": [
+        [
+          "hagia",
+          190,
+          -90,
+          500,
+          330,
+          -4,
+          1.0
+        ],
+        [
+          "horn",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          0.8
+        ],
+        [
+          "gen_s6_soul",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "لم تمت",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 2.3,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p07s02",
+      "start": 4.3,
+      "end": 13.12,
+      "cards": [
+        [
+          "walls",
+          190,
+          -90,
+          500,
+          330,
+          -5,
+          1.1
+        ],
+        [
+          "hagia",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.3
+        ],
+        [
+          "parchment",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "امتزاج",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#ffffff",
+          "at": 8.36,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p07s03",
+      "start": 13.12,
+      "end": 18.32,
+      "cards": [
+        [
+          "hagia",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "horn",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.2
+        ],
+        [
+          "gen_s6_soul",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "تبقى هي",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 14.68,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p07s04",
+      "start": 18.32,
+      "end": 24.96,
+      "cards": [
+        [
+          "gen_s6_miracle",
+          190,
+          -90,
+          500,
+          330,
+          -6,
+          1.2
+        ],
+        [
+          "parchment",
+          1380,
+          -90,
+          500,
+          330,
+          5,
+          0.8
+        ],
+        [
+          "ruins",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "معجزات سياسية",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#ffffff",
+          "at": 23.26,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 18.47
+        }
+      ]
+    },
+    {
+      "id": "p07s04b",
+      "start": 24.96,
+      "end": 31.7,
+      "cards": [
+        [
+          "ruins",
+          190,
+          -90,
+          500,
+          330,
+          -6,
+          1.2
+        ],
+        [
+          "parchment",
+          1380,
+          -90,
+          500,
+          330,
+          5,
+          0.8
+        ],
+        [
+          "gen_s6_miracle",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "معجزات سياسية",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#ffffff",
+          "at": 24.96,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 25.11
+        }
+      ]
+    },
+    {
+      "id": "p07s05",
+      "start": 31.7,
+      "end": 34.56,
+      "cards": [
+        [
+          "gen_s6_miracle",
+          190,
+          -90,
+          500,
+          330,
+          -4,
+          1.0
+        ],
+        [
+          "gen_s6_verdict",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          0.8
+        ],
+        [
+          "walls",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "ضعيف في التاريخ",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 33.04,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 31.85
+        }
+      ]
+    },
+    {
+      "id": "p07s06",
+      "start": 34.56,
+      "end": 40.08,
+      "cards": [
+        [
+          "gen_s6_verdict",
+          190,
+          -90,
+          500,
+          330,
+          -5,
+          1.1
+        ],
+        [
+          "gen_s3_protected",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.3
+        ],
+        [
+          "camp",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 34.71
+        }
+      ]
+    },
+    {
+      "id": "p07s06b",
+      "start": 40.08,
+      "end": 46.66,
+      "cards": [
+        [
+          "gen_s3_protected",
+          190,
+          -90,
+          500,
+          330,
+          -5,
+          1.1
+        ],
+        [
+          "gen_s6_verdict",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.3
+        ],
+        [
+          "camp",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "محمية ومحاصرة",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#ffffff",
+          "at": 40.86,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 40.23
+        }
+      ]
+    },
+    {
+      "id": "p07s07",
+      "start": 46.66,
+      "end": 51.08,
+      "cards": [
+        [
+          "gen_s6_fate",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "gen_s4_direction",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.2
+        ],
+        [
+          "parchment",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "لا في وجهته",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 49.5,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 46.81
+        }
+      ]
+    }
+  ],
+  "sweeps": [
+    {
+      "at": 18.32,
+      "photo": "gen_s6_miracle",
+      "dir": 1
+    },
+    {
+      "at": 46.66,
+      "photo": "gen_s6_fate",
+      "dir": -1
+    }
+  ],
+  "sourceText": []
+}

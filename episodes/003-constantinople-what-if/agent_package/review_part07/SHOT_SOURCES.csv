@@ -1,0 +1,12 @@
+id,local_start,local_end,V4_start,V4_end,screen_text,assets,rights
+p07s01,0.0,4.3,366.62,370.92,لم تمت,hagia; horn; gen_s6_soul,Package source; generated commercial rights or Commons/source licence attribution unverified
+p07s02,4.3,13.12,370.92,379.74,امتزاج,walls; hagia; parchment,Package source; generated commercial rights or Commons/source licence attribution unverified
+p07s03,13.12,18.32,379.74,384.94,تبقى هي,hagia; horn; gen_s6_soul,Package source; generated commercial rights or Commons/source licence attribution unverified
+p07s04,18.32,24.96,384.94,391.58,معجزات سياسية,gen_s6_miracle; parchment; ruins,Package source; generated commercial rights or Commons/source licence attribution unverified
+p07s04b,24.96,31.7,391.58,398.32,معجزات سياسية,ruins; parchment; gen_s6_miracle,Package source; generated commercial rights or Commons/source licence attribution unverified
+p07s05,31.7,34.56,398.32,401.18,ضعيف في التاريخ,gen_s6_miracle; gen_s6_verdict; walls,Package source; generated commercial rights or Commons/source licence attribution unverified
+p07s06,34.56,40.08,401.18,406.7,,gen_s6_verdict; gen_s3_protected; camp,Package source; generated commercial rights or Commons/source licence attribution unverified
+p07s06b,40.08,46.66,406.7,413.28,محمية ومحاصرة,gen_s3_protected; gen_s6_verdict; camp,Package source; generated commercial rights or Commons/source licence attribution unverified
+p07s07,46.66,51.08,413.28,417.7,لا في وجهته,gen_s6_fate; gen_s4_direction; parchment,Package source; generated commercial rights or Commons/source licence attribution unverified
+sweep_01,18.04,18.6,384.66,385.22,,gen_s6_miracle,Package generated; commercial rights unverified
+sweep_02,46.38,46.94,413.0,413.56,,gen_s6_fate,Package generated; commercial rights unverified
