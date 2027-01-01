@@ -1,0 +1,618 @@
+{
+  "fps": 24,
+  "duration": 66.9,
+  "logo": {
+    "src": "assets/rawaq_logo.png",
+    "x": 40,
+    "y": 32,
+    "width": 128,
+    "opacity": 0.95
+  },
+  "photos": {
+    "gen_s2_cannon": {
+      "src": "assets/gen_s2_cannon.jpg"
+    },
+    "commons_armoury": {
+      "src": "assets/commons_armoury.jpg"
+    },
+    "camp": {
+      "src": "assets/camp.jpg"
+    },
+    "walls": {
+      "src": "assets/walls.jpg"
+    },
+    "ruins": {
+      "src": "assets/ruins.jpg"
+    },
+    "gen_s1_defenders": {
+      "src": "assets/gen_s1_defenders.jpg"
+    },
+    "parchment": {
+      "src": "assets/parchment.jpg"
+    },
+    "gen_s0_dawn": {
+      "src": "assets/gen_s0_dawn.jpg"
+    },
+    "commons_chain": {
+      "src": "assets/commons_chain.jpg"
+    },
+    "gen_s2_chain": {
+      "src": "assets/gen_s2_chain.jpg"
+    },
+    "horn": {
+      "src": "assets/horn.jpg"
+    },
+    "gen_s2_ships_land": {
+      "src": "assets/gen_s2_ships_land.jpg"
+    },
+    "commons_genoa": {
+      "src": "assets/commons_genoa.jpg"
+    },
+    "gen_s2_assault": {
+      "src": "assets/gen_s2_assault.jpg"
+    },
+    "gen_s2_fall": {
+      "src": "assets/gen_s2_fall.jpg"
+    },
+    "hagia": {
+      "src": "assets/hagia.jpg"
+    }
+  },
+  "videos": {},
+  "scenes": [
+    {
+      "id": "p03s01",
+      "start": 0.0,
+      "end": 7.1,
+      "cards": [
+        [
+          "gen_s2_cannon",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "commons_armoury",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          0.8
+        ],
+        [
+          "camp",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "مدفع أوربان",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#d8be96",
+          "at": 2.98,
+          "backing": true
+        }
+      ]
+    },
+    {
+      "id": "p03s02",
+      "start": 7.1,
+      "end": 13.0,
+      "cards": [
+        [
+          "commons_armoury",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.1
+        ],
+        [
+          "walls",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          1.3
+        ],
+        [
+          "ruins",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "مرات قليلة يوميًا",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#ffffff",
+          "at": 11.16,
+          "backing": true
+        }
+      ]
+    },
+    {
+      "id": "p03s03",
+      "start": 13.0,
+      "end": 18.4,
+      "cards": [
+        [
+          "walls",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "gen_s1_defenders",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          1.2
+        ],
+        [
+          "parchment",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "ترميم ليلي",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#d8be96",
+          "at": 15.72,
+          "backing": true
+        }
+      ]
+    },
+    {
+      "id": "p03s04",
+      "start": 18.4,
+      "end": 22.6,
+      "cards": [
+        [
+          "ruins",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.2
+        ],
+        [
+          "walls",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          0.8
+        ],
+        [
+          "gen_s0_dawn",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "يسقط / يقوم",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#ffffff",
+          "at": 19.26,
+          "backing": true
+        }
+      ]
+    },
+    {
+      "id": "p03s05",
+      "start": 22.6,
+      "end": 28.0,
+      "cards": [
+        [
+          "commons_chain",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "gen_s2_chain",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          0.8
+        ],
+        [
+          "horn",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "السلسلة الحديدية",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#d8be96",
+          "at": 26.02,
+          "backing": true
+        }
+      ]
+    },
+    {
+      "id": "p03s06_intro",
+      "start": 28.0,
+      "end": 32.26,
+      "cards": [
+        [
+          "gen_s2_ships_land",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.1
+        ],
+        [
+          "horn",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          1.3
+        ],
+        [
+          "camp",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ]
+    },
+    {
+      "id": "p03s06",
+      "start": 32.26,
+      "end": 35.1,
+      "cards": [
+        [
+          "gen_s2_ships_land",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.1
+        ],
+        [
+          "horn",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          1.3
+        ],
+        [
+          "camp",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "counter": {
+        "suffix": "",
+        "to": 70,
+        "doneAt": 32.26,
+        "x": 960,
+        "y": 470,
+        "size": 220,
+        "from": 70
+      },
+      "strips": [
+        {
+          "text": "سفينة برًا تقريبًا",
+          "x": 960,
+          "y": 680,
+          "at": 32.26,
+          "size": 55
+        }
+      ]
+    },
+    {
+      "id": "p03s07",
+      "start": 35.1,
+      "end": 39.8,
+      "cards": [
+        [
+          "horn",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "gen_s2_ships_land",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          1.2
+        ],
+        [
+          "parchment",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "البوسفور ← القرن الذهبي",
+          "x": 960,
+          "y": 540,
+          "size": 94,
+          "color": "#d8be96",
+          "at": 36.38,
+          "backing": true
+        }
+      ]
+    },
+    {
+      "id": "p03s08",
+      "start": 39.8,
+      "end": 44.4,
+      "cards": [
+        [
+          "horn",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.2
+        ],
+        [
+          "commons_genoa",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          0.8
+        ],
+        [
+          "walls",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "داخل الميناء الآمن",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#ffffff",
+          "at": 42.9,
+          "backing": true
+        }
+      ]
+    },
+    {
+      "id": "p03s09",
+      "start": 44.4,
+      "end": 49.6,
+      "cards": [
+        [
+          "gen_s2_assault",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "gen_s0_dawn",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          0.8
+        ],
+        [
+          "camp",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "فجر 29 مايو",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#d8be96",
+          "at": 45.54,
+          "backing": true
+        }
+      ]
+    },
+    {
+      "id": "p03s10",
+      "start": 49.6,
+      "end": 58.4,
+      "cards": [
+        [
+          "gen_s1_defenders",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.1
+        ],
+        [
+          "walls",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          1.3
+        ],
+        [
+          "ruins",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "سقط قائد الدفاع",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#ffffff",
+          "at": 51.02,
+          "backing": true
+        }
+      ]
+    },
+    {
+      "id": "p03s11",
+      "start": 58.4,
+      "end": 66.9,
+      "cards": [
+        [
+          "gen_s2_fall",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "walls",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          1.2
+        ],
+        [
+          "hagia",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "اختراق الأسوار",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#d8be96",
+          "at": 58.42,
+          "backing": true
+        }
+      ]
+    }
+  ],
+  "sweeps": [
+    {
+      "at": 18.4,
+      "photo": "ruins",
+      "dir": 1
+    },
+    {
+      "at": 35.1,
+      "photo": "horn",
+      "dir": -1
+    },
+    {
+      "at": 49.6,
+      "photo": "gen_s1_defenders",
+      "dir": 1
+    }
+  ],
+  "sourceText": []
+}
