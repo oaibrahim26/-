@@ -1,0 +1,552 @@
+{
+  "fps": 24,
+  "duration": 64.4,
+  "logo": {
+    "src": "assets/rawaq_logo.png",
+    "x": 40,
+    "y": 32,
+    "width": 128,
+    "opacity": 0.95
+  },
+  "photos": {
+    "gen_s5_trade": {
+      "src": "assets/gen_s5_trade.jpg"
+    },
+    "parchment": {
+      "src": "assets/parchment.jpg"
+    },
+    "commons_genoa": {
+      "src": "assets/commons_genoa.jpg"
+    },
+    "ruins": {
+      "src": "assets/ruins.jpg"
+    },
+    "horn": {
+      "src": "assets/horn.jpg"
+    },
+    "commons_carracks": {
+      "src": "assets/commons_carracks.jpg"
+    },
+    "gen_s5_ships": {
+      "src": "assets/gen_s5_ships.jpg"
+    },
+    "walls": {
+      "src": "assets/walls.jpg"
+    },
+    "hagia": {
+      "src": "assets/hagia.jpg"
+    },
+    "gen_s6_soul": {
+      "src": "assets/gen_s6_soul.jpg"
+    },
+    "gen_s6_manuscripts": {
+      "src": "assets/gen_s6_manuscripts.jpg"
+    }
+  },
+  "videos": {},
+  "scenes": [
+    {
+      "id": "p06s01",
+      "start": 0.0,
+      "end": 7.68,
+      "cards": [
+        [
+          "gen_s5_trade",
+          190,
+          -90,
+          500,
+          330,
+          -4,
+          1.0
+        ],
+        [
+          "parchment",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          0.8
+        ],
+        [
+          "commons_genoa",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "الحكاية المشهورة",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 0.0,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p06s02",
+      "start": 7.68,
+      "end": 11.2,
+      "cards": [
+        [
+          "parchment",
+          190,
+          -90,
+          500,
+          330,
+          -5,
+          1.1
+        ],
+        [
+          "gen_s5_trade",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.3
+        ],
+        [
+          "ruins",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "مبسّطة أكثر",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#ffffff",
+          "at": 9.04,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p06s03",
+      "start": 11.2,
+      "end": 20.18,
+      "cards": [
+        [
+          "commons_genoa",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "gen_s5_trade",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.2
+        ],
+        [
+          "horn",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "التجارة استمرت",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 12.9,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p06s04",
+      "start": 20.18,
+      "end": 28.2,
+      "cards": [
+        [
+          "commons_carracks",
+          190,
+          -90,
+          500,
+          330,
+          -6,
+          1.2
+        ],
+        [
+          "parchment",
+          1380,
+          -90,
+          500,
+          330,
+          5,
+          0.8
+        ],
+        [
+          "horn",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "حول أفريقيا",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#ffffff",
+          "at": 21.5,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p06s05",
+      "start": 28.2,
+      "end": 34.38,
+      "cards": [
+        [
+          "walls",
+          190,
+          -90,
+          500,
+          330,
+          -4,
+          1.0
+        ],
+        [
+          "commons_carracks",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          0.8
+        ],
+        [
+          "parchment",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 28.35
+        }
+      ]
+    },
+    {
+      "id": "p06s05b",
+      "start": 34.38,
+      "end": 39.54,
+      "cards": [
+        [
+          "commons_carracks",
+          190,
+          -90,
+          500,
+          330,
+          -4,
+          1.0
+        ],
+        [
+          "walls",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          0.8
+        ],
+        [
+          "parchment",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "يوقف الاستكشاف؟",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 37.19,
+          "backing": true,
+          "atomic": true,
+          "strikeAt": 38.2
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 34.53
+        }
+      ]
+    },
+    {
+      "id": "p06s06",
+      "start": 39.54,
+      "end": 45.24,
+      "cards": [
+        [
+          "commons_carracks",
+          190,
+          -90,
+          500,
+          330,
+          -5,
+          1.1
+        ],
+        [
+          "horn",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.3
+        ],
+        [
+          "gen_s5_trade",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "المحيطات تُفتح",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#ffffff",
+          "at": 39.54,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 39.69
+        }
+      ]
+    },
+    {
+      "id": "p06s07",
+      "start": 45.24,
+      "end": 50.0,
+      "cards": [
+        [
+          "parchment",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "walls",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.2
+        ],
+        [
+          "hagia",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "لا مفتاح واحد",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 45.76,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p06s08",
+      "start": 50.0,
+      "end": 59.3,
+      "cards": [
+        [
+          "gen_s6_soul",
+          190,
+          -90,
+          500,
+          330,
+          -6,
+          1.2
+        ],
+        [
+          "hagia",
+          1380,
+          -90,
+          500,
+          330,
+          5,
+          0.8
+        ],
+        [
+          "gen_s6_manuscripts",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "روح المدينة",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#ffffff",
+          "at": 51.14,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 50.15
+        }
+      ]
+    },
+    {
+      "id": "p06s08b",
+      "start": 59.3,
+      "end": 64.4,
+      "cards": [
+        [
+          "gen_s6_manuscripts",
+          190,
+          -90,
+          500,
+          330,
+          -6,
+          1.2
+        ],
+        [
+          "hagia",
+          1380,
+          -90,
+          500,
+          330,
+          5,
+          0.8
+        ],
+        [
+          "gen_s6_soul",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "روح المدينة",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#ffffff",
+          "at": 59.3,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 59.45
+        }
+      ]
+    }
+  ],
+  "sweeps": [
+    {
+      "at": 21.5,
+      "photo": "commons_carracks",
+      "dir": 1
+    },
+    {
+      "at": 46.5,
+      "photo": "parchment",
+      "dir": -1
+    }
+  ],
+  "sourceText": []
+}

@@ -1,0 +1,11 @@
+id,local_start,local_end,V4_start,V4_end,screen_text,assets,rights
+p06s01,0.0,7.68,302.22,309.9,الحكاية المشهورة,gen_s5_trade; parchment; commons_genoa,Package asset; generated commercial rights or Commons/source licence attribution unverified
+p06s02,7.68,11.2,309.9,313.42,مبسّطة أكثر,parchment; gen_s5_trade; ruins,Package asset; generated commercial rights or Commons/source licence attribution unverified
+p06s03,11.2,20.18,313.42,322.4,التجارة استمرت,commons_genoa; gen_s5_trade; horn,Package asset; generated commercial rights or Commons/source licence attribution unverified
+p06s04,20.18,28.2,322.4,330.42,حول أفريقيا,commons_carracks; parchment; horn,Package asset; generated commercial rights or Commons/source licence attribution unverified
+p06s05,28.2,34.38,330.42,336.6,,walls; commons_carracks; parchment,Package asset; generated commercial rights or Commons/source licence attribution unverified
+p06s05b,34.38,39.54,336.6,341.76,يوقف الاستكشاف؟,commons_carracks; walls; parchment,Package asset; generated commercial rights or Commons/source licence attribution unverified
+p06s06,39.54,45.24,341.76,347.46,المحيطات تُفتح,commons_carracks; horn; gen_s5_trade,Package asset; generated commercial rights or Commons/source licence attribution unverified
+p06s07,45.24,50.0,347.46,352.22,لا مفتاح واحد,parchment; walls; hagia,Package asset; generated commercial rights or Commons/source licence attribution unverified
+p06s08,50.0,59.3,352.22,361.52,روح المدينة,gen_s6_soul; hagia; gen_s6_manuscripts,Package asset; generated commercial rights or Commons/source licence attribution unverified
+p06s08b,59.3,64.4,361.52,366.62,روح المدينة,gen_s6_manuscripts; hagia; gen_s6_soul,Package asset; generated commercial rights or Commons/source licence attribution unverified
