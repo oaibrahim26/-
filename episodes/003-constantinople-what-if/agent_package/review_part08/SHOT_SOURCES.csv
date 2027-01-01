@@ -1,0 +1,16 @@
+id,local_start,local_end,V4_absolute_start,absolute_end,text,assets,rights_status
+p08s01,0.0,2.74,417.7,420.44,عودة إلى الفجر,gen_s7_dawn; gen_s0_dawn; walls,Source package; generated commercial rights or photo provenance/licences/attribution unverified
+p08s02a,2.74,5.2,420.44,422.9,21; عمر السلطان,gen_s7_sultan; gen_s7_emperor; camp,Source package; generated commercial rights or photo provenance/licences/attribution unverified
+p08s02b,5.2,7.22,422.9,424.92,رفض الهرب,gen_s7_sultan; gen_s7_emperor; camp,Source package; generated commercial rights or photo provenance/licences/attribution unverified
+p08s03,7.22,13.56,424.92,431.26,53; يوم صمود,gen_s7_city; walls; gen_s0_dawn,Source package; generated commercial rights or photo provenance/licences/attribution unverified
+p08s04a,13.56,18.86,431.26,436.56,يوم آخر؟,gen_s7_oneday; gen_s7_later; ruins,Source package; generated commercial rights or photo provenance/licences/attribution unverified
+p08s04b,18.86,24.36,436.56,442.06,يوم آخر؟,gen_s7_later; gen_s7_oneday; ruins,Source package; generated commercial rights or photo provenance/licences/attribution unverified
+p08s05,24.36,32.8,442.06,450.5,يؤجل القادم,gen_s7_history; parchment; hagia,Source package; generated commercial rights or photo provenance/licences/attribution unverified
+p08s06,32.8,39.73,450.5,457.43,رأيك أنت؟,gen_s7_question; walls; horn,Source package; generated commercial rights or photo provenance/licences/attribution unverified
+p08s07,39.73,44.76,457.43,462.46,حصار أم تسوية؟,gen_s7_choice; gen_s4_siege_again; gen_s3_terms,Source package; generated commercial rights or photo provenance/licences/attribution unverified
+p08s08,44.76,46.7,462.46,464.4,التعليقات,gen_s7_comment; parchment; hagia,Source package; generated commercial rights or photo provenance/licences/attribution unverified
+p08s09a,46.7,51.92,464.4,469.62,اشترك في رواق,gen_s7_subscribe; gen_s7_next; gen_s7_end,Source package; generated commercial rights or photo provenance/licences/attribution unverified
+p08s09b,51.92,57.56,469.62,475.26,اشترك في رواق,gen_s7_next; gen_s7_subscribe; gen_s7_end,Source package; generated commercial rights or photo provenance/licences/attribution unverified
+p08credits,57.56,63.541667,475.26,481.2417,المصادر والاعتمادات; إنتاج: رواق; مصادر الصور: حزمة رواق وويكيميديا كومنز; المراجع التاريخية والتراخيص: قيد التحقق; استُخدم الذكاء الاصطناعي في الصور والصوت والإنتاج,,Source package; generated commercial rights or photo provenance/licences/attribution unverified
+sweep,13.28,13.84,430.98,431.54,,gen_s7_oneday,Generated image; rights unverified
+sweep,39.45,40.01,457.15,457.71,,gen_s7_choice,Generated image; rights unverified

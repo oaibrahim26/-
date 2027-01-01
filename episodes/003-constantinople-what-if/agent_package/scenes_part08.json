@@ -1,0 +1,765 @@
+{
+  "fps": 24,
+  "duration": 63.541666666666664,
+  "logo": {
+    "src": "assets/rawaq_logo.png",
+    "x": 40,
+    "y": 32,
+    "width": 128,
+    "opacity": 0.95
+  },
+  "photos": {
+    "gen_s7_dawn": {
+      "src": "assets/gen_s7_dawn.jpg"
+    },
+    "gen_s0_dawn": {
+      "src": "assets/gen_s0_dawn.jpg"
+    },
+    "walls": {
+      "src": "assets/walls.jpg"
+    },
+    "gen_s7_sultan": {
+      "src": "assets/gen_s7_sultan.jpg"
+    },
+    "gen_s7_emperor": {
+      "src": "assets/gen_s7_emperor.jpg"
+    },
+    "camp": {
+      "src": "assets/camp.jpg"
+    },
+    "gen_s7_city": {
+      "src": "assets/gen_s7_city.jpg"
+    },
+    "gen_s7_oneday": {
+      "src": "assets/gen_s7_oneday.jpg"
+    },
+    "gen_s7_later": {
+      "src": "assets/gen_s7_later.jpg"
+    },
+    "ruins": {
+      "src": "assets/ruins.jpg"
+    },
+    "gen_s7_history": {
+      "src": "assets/gen_s7_history.jpg"
+    },
+    "parchment": {
+      "src": "assets/parchment.jpg"
+    },
+    "hagia": {
+      "src": "assets/hagia.jpg"
+    },
+    "gen_s7_question": {
+      "src": "assets/gen_s7_question.jpg"
+    },
+    "horn": {
+      "src": "assets/horn.jpg"
+    },
+    "gen_s7_choice": {
+      "src": "assets/gen_s7_choice.jpg"
+    },
+    "gen_s4_siege_again": {
+      "src": "assets/gen_s4_siege_again.jpg"
+    },
+    "gen_s3_terms": {
+      "src": "assets/gen_s3_terms.jpg"
+    },
+    "gen_s7_comment": {
+      "src": "assets/gen_s7_comment.jpg"
+    },
+    "gen_s7_subscribe": {
+      "src": "assets/gen_s7_subscribe.jpg"
+    },
+    "gen_s7_next": {
+      "src": "assets/gen_s7_next.jpg"
+    },
+    "gen_s7_end": {
+      "src": "assets/gen_s7_end.jpg"
+    }
+  },
+  "videos": {},
+  "scenes": [
+    {
+      "id": "p08s01",
+      "start": 0.0,
+      "end": 2.74,
+      "cards": [
+        [
+          "gen_s7_dawn",
+          190,
+          -90,
+          500,
+          330,
+          -4,
+          1.0
+        ],
+        [
+          "gen_s0_dawn",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          0.8
+        ],
+        [
+          "walls",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "عودة إلى الفجر",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 0.3,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p08s02a",
+      "start": 2.74,
+      "end": 5.2,
+      "cards": [
+        [
+          "gen_s7_sultan",
+          190,
+          -90,
+          500,
+          330,
+          -5,
+          1.1
+        ],
+        [
+          "gen_s7_emperor",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.3
+        ],
+        [
+          "camp",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "21",
+          "x": 960,
+          "y": 490,
+          "size": 155,
+          "color": "#d8be96",
+          "at": 3.76,
+          "backing": true,
+          "atomic": true
+        },
+        {
+          "text": "عمر السلطان",
+          "x": 960,
+          "y": 670,
+          "size": 62,
+          "color": "#d8be96",
+          "at": 3.76,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p08s02b",
+      "start": 5.2,
+      "end": 7.22,
+      "cards": [
+        [
+          "gen_s7_sultan",
+          190,
+          -90,
+          500,
+          330,
+          -5,
+          1.1
+        ],
+        [
+          "gen_s7_emperor",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.3
+        ],
+        [
+          "camp",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "رفض الهرب",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 6.18,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p08s03",
+      "start": 7.22,
+      "end": 13.56,
+      "cards": [
+        [
+          "gen_s7_city",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "walls",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.2
+        ],
+        [
+          "gen_s0_dawn",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "53",
+          "x": 960,
+          "y": 490,
+          "size": 155,
+          "color": "#d8be96",
+          "at": 8.88,
+          "backing": true,
+          "atomic": true
+        },
+        {
+          "text": "يوم صمود",
+          "x": 960,
+          "y": 670,
+          "size": 62,
+          "color": "#d8be96",
+          "at": 8.88,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p08s04a",
+      "start": 13.56,
+      "end": 18.86,
+      "cards": [
+        [
+          "gen_s7_oneday",
+          190,
+          -90,
+          500,
+          330,
+          -6,
+          1.2
+        ],
+        [
+          "gen_s7_later",
+          1380,
+          -90,
+          500,
+          330,
+          5,
+          0.8
+        ],
+        [
+          "ruins",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "يوم آخر؟",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 14.12,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 13.71
+        }
+      ]
+    },
+    {
+      "id": "p08s04b",
+      "start": 18.86,
+      "end": 24.36,
+      "cards": [
+        [
+          "gen_s7_later",
+          190,
+          -90,
+          500,
+          330,
+          -6,
+          1.2
+        ],
+        [
+          "gen_s7_oneday",
+          1380,
+          -90,
+          500,
+          330,
+          5,
+          0.8
+        ],
+        [
+          "ruins",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "يوم آخر؟",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 18.86,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 19.01
+        }
+      ]
+    },
+    {
+      "id": "p08s05",
+      "start": 24.36,
+      "end": 32.8,
+      "cards": [
+        [
+          "gen_s7_history",
+          190,
+          -90,
+          500,
+          330,
+          -4,
+          1.0
+        ],
+        [
+          "parchment",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          0.8
+        ],
+        [
+          "hagia",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "يؤجل القادم",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 31.36,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 24.51
+        }
+      ]
+    },
+    {
+      "id": "p08s06",
+      "start": 32.8,
+      "end": 39.73,
+      "cards": [
+        [
+          "gen_s7_question",
+          190,
+          -90,
+          500,
+          330,
+          -5,
+          1.1
+        ],
+        [
+          "walls",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.3
+        ],
+        [
+          "horn",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "رأيك أنت؟",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 33.7,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 32.95
+        }
+      ]
+    },
+    {
+      "id": "p08s07",
+      "start": 39.73,
+      "end": 44.76,
+      "cards": [
+        [
+          "gen_s7_choice",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "gen_s4_siege_again",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.2
+        ],
+        [
+          "gen_s3_terms",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "حصار أم تسوية؟",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 39.73,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 39.88
+        }
+      ]
+    },
+    {
+      "id": "p08s08",
+      "start": 44.76,
+      "end": 46.7,
+      "cards": [
+        [
+          "gen_s7_comment",
+          190,
+          -90,
+          500,
+          330,
+          -6,
+          1.2
+        ],
+        [
+          "parchment",
+          1380,
+          -90,
+          500,
+          330,
+          5,
+          0.8
+        ],
+        [
+          "hagia",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "التعليقات",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 45.54,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p08s09a",
+      "start": 46.7,
+      "end": 51.92,
+      "cards": [
+        [
+          "gen_s7_subscribe",
+          190,
+          -90,
+          500,
+          330,
+          -4,
+          1.0
+        ],
+        [
+          "gen_s7_next",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          0.8
+        ],
+        [
+          "gen_s7_end",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "اشترك في رواق",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 48.4,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p08s09b",
+      "start": 51.92,
+      "end": 57.56,
+      "cards": [
+        [
+          "gen_s7_next",
+          190,
+          -90,
+          500,
+          330,
+          -4,
+          1.0
+        ],
+        [
+          "gen_s7_subscribe",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          0.8
+        ],
+        [
+          "gen_s7_end",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "اشترك في رواق",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 51.92,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p08credits",
+      "start": 57.56,
+      "end": 63.541667,
+      "cards": [],
+      "words": [
+        {
+          "text": "المصادر والاعتمادات",
+          "x": 960,
+          "y": 320,
+          "size": 86,
+          "color": "#d8be96",
+          "at": 57.56,
+          "backing": true,
+          "atomic": true
+        },
+        {
+          "text": "إنتاج: رواق",
+          "x": 960,
+          "y": 445,
+          "size": 52,
+          "color": "#ffffff",
+          "at": 57.56,
+          "backing": true,
+          "atomic": true
+        },
+        {
+          "text": "مصادر الصور: حزمة رواق وويكيميديا كومنز",
+          "x": 960,
+          "y": 550,
+          "size": 46,
+          "color": "#ffffff",
+          "at": 57.56,
+          "backing": true,
+          "atomic": true
+        },
+        {
+          "text": "المراجع التاريخية والتراخيص: قيد التحقق",
+          "x": 960,
+          "y": 650,
+          "size": 46,
+          "color": "#ffffff",
+          "at": 57.56,
+          "backing": true,
+          "atomic": true
+        },
+        {
+          "text": "استُخدم الذكاء الاصطناعي في الصور والصوت والإنتاج",
+          "x": 960,
+          "y": 750,
+          "size": 45,
+          "color": "#d8be96",
+          "at": 57.56,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    }
+  ],
+  "sweeps": [
+    {
+      "at": 13.56,
+      "photo": "gen_s7_oneday",
+      "dir": 1
+    },
+    {
+      "at": 39.73,
+      "photo": "gen_s7_choice",
+      "dir": -1
+    }
+  ],
+  "sourceText": []
+}
