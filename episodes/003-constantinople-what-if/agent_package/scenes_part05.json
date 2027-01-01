@@ -1,0 +1,583 @@
+{
+  "fps": 24,
+  "duration": 66.38,
+  "logo": {
+    "src": "assets/rawaq_logo.png",
+    "x": 40,
+    "y": 32,
+    "width": 128,
+    "opacity": 0.95
+  },
+  "photos": {
+    "gen_s4_empire": {
+      "src": "assets/gen_s4_empire.jpg"
+    },
+    "camp": {
+      "src": "assets/camp.jpg"
+    },
+    "parchment": {
+      "src": "assets/parchment.jpg"
+    },
+    "gen_s4_army": {
+      "src": "assets/gen_s4_army.jpg"
+    },
+    "commons_armoury": {
+      "src": "assets/commons_armoury.jpg"
+    },
+    "walls": {
+      "src": "assets/walls.jpg"
+    },
+    "ruins": {
+      "src": "assets/ruins.jpg"
+    },
+    "gen_s4_shaken": {
+      "src": "assets/gen_s4_shaken.jpg"
+    },
+    "gen_s4_return": {
+      "src": "assets/gen_s4_return.jpg"
+    },
+    "gen_s2_assault": {
+      "src": "assets/gen_s2_assault.jpg"
+    },
+    "gen_s4_capital": {
+      "src": "assets/gen_s4_capital.jpg"
+    },
+    "horn": {
+      "src": "assets/horn.jpg"
+    },
+    "hagia": {
+      "src": "assets/hagia.jpg"
+    },
+    "gen_s4_timing": {
+      "src": "assets/gen_s4_timing.jpg"
+    },
+    "gen_s4_direction": {
+      "src": "assets/gen_s4_direction.jpg"
+    },
+    "gen_s4_siege_again": {
+      "src": "assets/gen_s4_siege_again.jpg"
+    },
+    "gen_s5_ships": {
+      "src": "assets/gen_s5_ships.jpg"
+    },
+    "commons_carracks": {
+      "src": "assets/commons_carracks.jpg"
+    }
+  },
+  "videos": {},
+  "scenes": [
+    {
+      "id": "p05s01",
+      "start": 0.0,
+      "end": 6.32,
+      "cards": [
+        [
+          "gen_s4_empire",
+          190,
+          -90,
+          500,
+          330,
+          -4,
+          1.0
+        ],
+        [
+          "camp",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          0.8
+        ],
+        [
+          "parchment",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "تسقط الدولة؟",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 3.34,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p05s02",
+      "start": 6.32,
+      "end": 12.66,
+      "cards": [
+        [
+          "gen_s4_army",
+          190,
+          -90,
+          500,
+          330,
+          -5,
+          1.1
+        ],
+        [
+          "gen_s4_empire",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.3
+        ],
+        [
+          "commons_armoury",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "دولة قائمة",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#ffffff",
+          "at": 8.52,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p05s02b",
+      "start": 12.66,
+      "end": 18.18,
+      "cards": [
+        [
+          "commons_armoury",
+          190,
+          -90,
+          500,
+          330,
+          -5,
+          1.1
+        ],
+        [
+          "gen_s4_empire",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.3
+        ],
+        [
+          "gen_s4_army",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "دولة قائمة",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#ffffff",
+          "at": 12.66,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p05s03",
+      "start": 18.18,
+      "end": 21.32,
+      "cards": [
+        [
+          "walls",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "gen_s4_empire",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.2
+        ],
+        [
+          "ruins",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "مدينة واحدة",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 18.18,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p05s04",
+      "start": 21.32,
+      "end": 29.98,
+      "cards": [
+        [
+          "gen_s4_shaken",
+          190,
+          -90,
+          500,
+          330,
+          -6,
+          1.2
+        ],
+        [
+          "camp",
+          1380,
+          -90,
+          500,
+          330,
+          5,
+          0.8
+        ],
+        [
+          "parchment",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "هزة مؤقتة",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#ffffff",
+          "at": 23.18,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 21.47
+        }
+      ]
+    },
+    {
+      "id": "p05s05",
+      "start": 29.98,
+      "end": 32.36,
+      "cards": [
+        [
+          "gen_s4_return",
+          190,
+          -90,
+          500,
+          330,
+          -4,
+          1.0
+        ],
+        [
+          "gen_s2_assault",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          0.8
+        ],
+        [
+          "walls",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "سيعود",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 31.26,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 30.13
+        }
+      ]
+    },
+    {
+      "id": "p05s06",
+      "start": 32.36,
+      "end": 42.36,
+      "cards": [
+        [
+          "gen_s4_capital",
+          190,
+          -90,
+          500,
+          330,
+          -5,
+          1.1
+        ],
+        [
+          "horn",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.3
+        ],
+        [
+          "hagia",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "قلب المشروع",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#ffffff",
+          "at": 36.64,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 32.51
+        }
+      ]
+    },
+    {
+      "id": "p05s07",
+      "start": 42.36,
+      "end": 49.94,
+      "cards": [
+        [
+          "gen_s4_timing",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "gen_s4_direction",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          1.2
+        ],
+        [
+          "parchment",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "التوقيت لا الاتجاه",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 48.08,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 42.51
+        }
+      ]
+    },
+    {
+      "id": "p05s08",
+      "start": 49.94,
+      "end": 58.32,
+      "cards": [
+        [
+          "gen_s4_siege_again",
+          190,
+          -90,
+          500,
+          330,
+          -6,
+          1.2
+        ],
+        [
+          "camp",
+          1380,
+          -90,
+          500,
+          330,
+          5,
+          0.8
+        ],
+        [
+          "walls",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "حصار جديد",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#ffffff",
+          "at": 49.94,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 50.09
+        }
+      ]
+    },
+    {
+      "id": "p05s09",
+      "start": 58.32,
+      "end": 66.38,
+      "cards": [
+        [
+          "commons_carracks",
+          190,
+          -90,
+          500,
+          330,
+          -4,
+          1.0
+        ],
+        [
+          "horn",
+          1380,
+          -90,
+          500,
+          330,
+          4,
+          0.8
+        ],
+        [
+          "parchment",
+          -30,
+          860,
+          500,
+          330,
+          3,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "الباب الثالث",
+          "x": 960,
+          "y": 540,
+          "size": 100,
+          "color": "#d8be96",
+          "at": 58.32,
+          "backing": true,
+          "atomic": true
+        }
+      ]
+    }
+  ],
+  "sweeps": [
+    {
+      "at": 15.9,
+      "photo": "gen_s4_shaken",
+      "dir": 1
+    },
+    {
+      "at": 35.8,
+      "photo": "gen_s4_timing",
+      "dir": -1
+    }
+  ],
+  "sourceText": []
+}

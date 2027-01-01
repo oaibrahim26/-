@@ -1,0 +1,11 @@
+scene,local_start_s,local_end_s,absolute_start_s,absolute_end_s,screen_text,assets,rights_status
+p05s01,0.0,6.32,235.84,242.16,تسقط الدولة؟,gen_s4_empire; camp; parchment,package source; generated commercial rights or provenance/licence unverified
+p05s02,6.32,12.66,242.16,248.5,دولة قائمة,gen_s4_army; gen_s4_empire; commons_armoury,package source; generated commercial rights or provenance/licence unverified
+p05s02b,12.66,18.18,248.5,254.02,دولة قائمة,commons_armoury; gen_s4_empire; gen_s4_army,package source; generated commercial rights or provenance/licence unverified
+p05s03,18.18,21.32,254.02,257.16,مدينة واحدة,walls; gen_s4_empire; ruins,package source; generated commercial rights or provenance/licence unverified
+p05s04,21.32,29.98,257.16,265.82,هزة مؤقتة,gen_s4_shaken; camp; parchment,package source; generated commercial rights or provenance/licence unverified
+p05s05,29.98,32.36,265.82,268.2,سيعود,gen_s4_return; gen_s2_assault; walls,package source; generated commercial rights or provenance/licence unverified
+p05s06,32.36,42.36,268.2,278.2,قلب المشروع,gen_s4_capital; horn; hagia,package source; generated commercial rights or provenance/licence unverified
+p05s07,42.36,49.94,278.2,285.78,التوقيت لا الاتجاه,gen_s4_timing; gen_s4_direction; parchment,package source; generated commercial rights or provenance/licence unverified
+p05s08,49.94,58.32,285.78,294.16,حصار جديد,gen_s4_siege_again; camp; walls,package source; generated commercial rights or provenance/licence unverified
+p05s09,58.32,66.38,294.16,302.22,الباب الثالث,commons_carracks; horn; parchment,package source; generated commercial rights or provenance/licence unverified

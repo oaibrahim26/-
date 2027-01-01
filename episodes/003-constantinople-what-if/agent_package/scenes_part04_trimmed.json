@@ -1,0 +1,719 @@
+{
+  "fps": 24,
+  "duration": 58.04,
+  "logo": {
+    "src": "assets/rawaq_logo.png",
+    "x": 40,
+    "y": 32,
+    "width": 128,
+    "opacity": 0.95
+  },
+  "photos": {
+    "parchment": {
+      "src": "assets/parchment.jpg"
+    },
+    "gen_s0_dawn": {
+      "src": "assets/gen_s0_dawn.jpg"
+    },
+    "ruins": {
+      "src": "assets/ruins.jpg"
+    },
+    "gen_s3_survive": {
+      "src": "assets/gen_s3_survive.jpg"
+    },
+    "walls": {
+      "src": "assets/walls.jpg"
+    },
+    "camp": {
+      "src": "assets/camp.jpg"
+    },
+    "gen_s3_gate": {
+      "src": "assets/gen_s3_gate.jpg"
+    },
+    "gen_s3_morning": {
+      "src": "assets/gen_s3_morning.jpg"
+    },
+    "hagia": {
+      "src": "assets/hagia.jpg"
+    },
+    "horn": {
+      "src": "assets/horn.jpg"
+    },
+    "gen_s3_empty": {
+      "src": "assets/gen_s3_empty.jpg"
+    },
+    "gen_s3_time": {
+      "src": "assets/gen_s3_time.jpg"
+    },
+    "gen_s3_allies": {
+      "src": "assets/gen_s3_allies.jpg"
+    },
+    "commons_genoa": {
+      "src": "assets/commons_genoa.jpg"
+    },
+    "gen_s3_protected": {
+      "src": "assets/gen_s3_protected.jpg"
+    },
+    "gen_s3_terms": {
+      "src": "assets/gen_s3_terms.jpg"
+    }
+  },
+  "videos": {},
+  "scenes": [
+    {
+      "id": "p04s01",
+      "start": 0,
+      "end": 5.4,
+      "cards": [
+        [
+          "parchment",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "gen_s0_dawn",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          0.8
+        ],
+        [
+          "ruins",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "نمسح هذا الفجر",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#d8be96",
+          "at": 3.08,
+          "backing": true,
+          "strikeAt": 4.62,
+          "atomic": true
+        }
+      ]
+    },
+    {
+      "id": "p04s02",
+      "start": 5.4,
+      "end": 9.4,
+      "cards": [
+        [
+          "gen_s3_survive",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.1
+        ],
+        [
+          "walls",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          1.3
+        ],
+        [
+          "camp",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "الفرضية",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#ffffff",
+          "at": 5.4,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 5.550000000000001
+        }
+      ]
+    },
+    {
+      "id": "p04s03_intro",
+      "start": 9.4,
+      "end": 12.66,
+      "cards": [
+        [
+          "camp",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "gen_s3_gate",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          1.2
+        ],
+        [
+          "ruins",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 9.55
+        }
+      ]
+    },
+    {
+      "id": "p04s03",
+      "start": 12.66,
+      "end": 18.22,
+      "cards": [
+        [
+          "camp",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "gen_s3_gate",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          1.2
+        ],
+        [
+          "ruins",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "counter": {
+        "suffix": "",
+        "to": 53,
+        "doneAt": 12.66,
+        "x": 960,
+        "y": 470,
+        "size": 220,
+        "from": 53
+      },
+      "strips": [
+        {
+          "text": "يوم استنزاف",
+          "x": 960,
+          "y": 680,
+          "at": 12.66,
+          "size": 55,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 12.81
+        }
+      ]
+    },
+    {
+      "id": "p04s04",
+      "start": 18.22,
+      "end": 20.32,
+      "cards": [
+        [
+          "gen_s3_morning",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.2
+        ],
+        [
+          "hagia",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          0.8
+        ],
+        [
+          "horn",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "اليوم التالي؟",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#ffffff",
+          "at": 19.42,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 18.369999999999997
+        }
+      ]
+    },
+    {
+      "id": "p04s05",
+      "start": 20.32,
+      "end": 25.84,
+      "cards": [
+        [
+          "gen_s3_morning",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "gen_s3_empty",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          0.8
+        ],
+        [
+          "walls",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "احتفال… ثم حقيقة",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#d8be96",
+          "at": 20.95,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 20.47
+        }
+      ]
+    },
+    {
+      "id": "p04s06",
+      "start": 25.84,
+      "end": 33.32,
+      "cards": [
+        [
+          "gen_s3_empty",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.1
+        ],
+        [
+          "ruins",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          1.3
+        ],
+        [
+          "camp",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "خزينة فارغة",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#ffffff",
+          "at": 25.84,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 25.99
+        }
+      ]
+    },
+    {
+      "id": "p04s07",
+      "start": 33.32,
+      "end": 37.09,
+      "cards": [
+        [
+          "gen_s3_time",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "parchment",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          1.2
+        ],
+        [
+          "walls",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "يشتري وقتًا",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#d8be96",
+          "at": 36.02,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 33.47
+        }
+      ]
+    },
+    {
+      "id": "p04s08",
+      "start": 37.09,
+      "end": 40.38,
+      "cards": [
+        [
+          "gen_s3_time",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.2
+        ],
+        [
+          "horn",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          0.8
+        ],
+        [
+          "hagia",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "ماذا بالوقت؟",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#ffffff",
+          "at": 38.38,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 37.24
+        }
+      ]
+    },
+    {
+      "id": "p04s09",
+      "start": 40.38,
+      "end": 47.52,
+      "cards": [
+        [
+          "gen_s3_allies",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "commons_genoa",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          0.8
+        ],
+        [
+          "parchment",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "ثمن الدعم",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#d8be96",
+          "at": 41.46,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 40.53
+        }
+      ]
+    },
+    {
+      "id": "p04s10",
+      "start": 47.52,
+      "end": 54.32,
+      "cards": [
+        [
+          "gen_s3_protected",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.1
+        ],
+        [
+          "walls",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          1.3
+        ],
+        [
+          "horn",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "سيادة كاملة؟",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#ffffff",
+          "at": 51.7,
+          "backing": true,
+          "strikeAt": 52.15,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 47.67
+        }
+      ]
+    },
+    {
+      "id": "p04s11",
+      "start": 54.32,
+      "end": 58.04,
+      "cards": [
+        [
+          "gen_s3_terms",
+          190,
+          -90,
+          500,
+          330,
+          -3,
+          1.0
+        ],
+        [
+          "gen_s3_gate",
+          1380,
+          -90,
+          500,
+          330,
+          3,
+          1.2
+        ],
+        [
+          "ruins",
+          -30,
+          860,
+          500,
+          330,
+          2,
+          1.4
+        ]
+      ],
+      "words": [
+        {
+          "text": "نجاة بشروط",
+          "x": 960,
+          "y": 540,
+          "size": 125,
+          "color": "#d8be96",
+          "at": 54.32,
+          "backing": true,
+          "atomic": true
+        }
+      ],
+      "tags": [
+        {
+          "text": "سيناريو افتراضي",
+          "x": 1660,
+          "y": 1000,
+          "at": 54.47
+        }
+      ]
+    }
+  ],
+  "sweeps": [
+    {
+      "at": 18.22,
+      "photo": "gen_s3_morning",
+      "dir": 1
+    },
+    {
+      "at": 33.32,
+      "photo": "gen_s3_time",
+      "dir": -1
+    },
+    {
+      "at": 47.52,
+      "photo": "gen_s3_protected",
+      "dir": 1
+    }
+  ],
+  "sourceText": []
+}
