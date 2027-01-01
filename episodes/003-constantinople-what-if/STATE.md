@@ -153,3 +153,9 @@
 
 ## Agent package — Part 02 / Luna review, NOT approved
 Instruction package Drive `1LYyKC6I1yBmW_SKCyJ_RDGdVSZwa3HQq` MD5 `4f8e752f63b2481fdbe97a59f5aa305c`; V4 50.1–110.9s. JSON/text/timings unchanged. Build log: `missing videos (fallback used): []`. 1080p/24, full decode OK, AAC −14.07 LUFS / −1.45 dBTP; SHA256 `9be412765b22ed394d7272e1953884b0a3065a37c57f305289e799e63c49a086`. Drive https://drive.google.com/file/d/1q6Aq602upCSzUz3vgpSmInr5u71DKU_r/view reader permission confirmed, connected-account download matched; anonymous page fetch HTTP 422, not independently confirmed. QC and frames/audio in `agent_package/review_part02/`. Timing mismatch around 700 Genoese/7000 defenders and overlap/repeated imagery need Luna's review; assets' commercial/licence status unverified. No SFX added, audio not listened to and full motion not watched. No Part03 until Luna reviews; no publication.
+
+## Part 02 — نسخة لونا المعدلة للمراجعة فقط
+
+عُدلت `agent_package/scenes_part02.json`: تقديم جنوة إلى 23.23 ثانية محليًا، إظهار تقدير الجيش 60–100 ألف عند 40.42 ثانية محليًا، وتصغير اسم قسطنطين وترتيب البطاقات. لم يتغير القالب أو الشعار أو الألوان. نسخة الرندر والصوت والإطارات وتقرير الفحص في `agent_package/review_part02_v2/`.
+
+الفيديو 60.80 ثانية، 1080p/24، فُك كاملًا دون خطأ؛ قياس الصوت بعد AAC: −14.07 LUFS و−1.45 dBTP. سطر البناء: `missing videos (fallback used): []`. بصمة SHA256: `3974a190ac54f018025a5a44fec921e2eeed553df1bff90f5f43d9e5177f951a`. [نسخة Drive](https://drive.google.com/file/d/1G5lDCvwIQmjvRjweKJCpX2M1BP2RyaAm/view) صلاحيتها قارئ لكل من لديه الرابط؛ التنزيل بالحساب طابق البصمة، لكن الاختبار المجهول أعاد HTTP 422 ولم يؤكد التشغيل. فُحصت إطارات مأخوذة من الرندر النهائي، ولم يستمع الوكيل أو يشاهد الحركة كاملة. بانتظار مراجعة لونا؛ لا Part 03 ولا نشر، وحقوق الأصول وإسنادها وملاءمة بعضها لا تزال معلقة.
